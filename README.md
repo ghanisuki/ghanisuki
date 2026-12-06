@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="animasi.gif" width="400">
+    <img src="animasi.gif.gif" width="400">
 </p>
 
 <h1 align="center">Hai, saya Ghani 👋</h1>

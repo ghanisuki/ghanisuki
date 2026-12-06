@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0B1D51&height=200&section=header&text=Ghani&fontSize=60&fontColor=D4AF37&animation=fadeIn&desc=Laravel%20Enthusiast&descSize=20&descAlignY=65" width="100%">
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ghanisuki/ghanisuki/main/animasi.gif.gif" width="400">
+  <img src="animasi.gif.gif" width="400">
 </p>
 
 <p align="center">
@@ -37,4 +37,4 @@
   <img src="https://github-readme-stats.vercel.app/api?username=ghanisuki&show_icons=true&bg_color=0B1D51&title_color=D4AF37&text_color=BFD7FF&icon_color=7FB3FF&border_color=D4AF37" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0B1D51&height=120&section=footer" width="100%">
+<img

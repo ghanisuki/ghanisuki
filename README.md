@@ -1,23 +1,30 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0B1D51&height=200&section=header&text=Ghani&fontSize=60&fontColor=D4AF37&animation=fadeIn&desc=Laravel%20Enthusiast&descSize=20&descAlignY=65" width="100%">
+
 <p align="center">
-   <img src="https://raw.githubusercontent.com/ghanisuki/ghanisuki/main/animasi.gif.gif" width="400">
+  <img src="https://raw.githubusercontent.com/ghanisuki/ghanisuki/main/animasi.gif.gif" width="400">
 </p>
 
-<h1 align="center">Hai, saya Ghani 👋</h1>
-<p align="center">[Peran, misal: Web Developer | Mahasiswa | Laravel Enthusiast]</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=D4AF37&center=true&vCenter=true&width=450&lines=Hai,+saya+Ghani+%E2%9C%A8;Mahasiswa+%7C+Web+Developer;Sedang+membangun+Kursusku" />
+</p>
 
-### 🚀 Tentang Saya
-- 🔭 Sedang mengerjakan: Kursusku, platform kursus berbasis Laravel
-- 🌱 Sedang belajar: [teknologi yang sedang dipelajari]
+---
+
+### ✨ Tentang Saya
+- 🔭 Sedang mengerjakan: **Kursusku**, platform kursus berbasis Laravel
+- 🌱 Sedang belajar: **Laravel dan MySQL**
 - 📍 Berasal dari: Padang, Indonesia
-- 📫 Hubungi saya: [email / LinkedIn / Instagram]
+- 📫 Hubungi saya: **ISI_KONTAKMU**
 
 ### 🛠️ Tech Stack
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/PHP-0B1D51?style=for-the-badge&logo=php&logoColor=D4AF37" />
+  <img src="https://img.shields.io/badge/Laravel-0B1D51?style=for-the-badge&logo=laravel&logoColor=D4AF37" />
+  <img src="https://img.shields.io/badge/HTML5-0B1D51?style=for-the-badge&logo=html5&logoColor=D4AF37" />
+  <img src="https://img.shields.io/badge/CSS3-0B1D51?style=for-the-badge&logo=css3&logoColor=D4AF37" />
+  <img src="https://img.shields.io/badge/JavaScript-0B1D51?style=for-the-badge&logo=javascript&logoColor=D4AF37" />
+  <img src="https://img.shields.io/badge/Git-0B1D51?style=for-the-badge&logo=git&logoColor=D4AF37" />
+</p>
 
 ### 📌 Proyek Unggulan
 | Proyek | Deskripsi |
@@ -26,4 +33,8 @@
 | [kursusku-prototype](https://github.com/ghanisuki/kursusku-prototype) | Prototype awal dari Kursusku |
 
 ### 📊 Statistik GitHub
-![S
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ghanisuki&show_icons=true&bg_color=0B1D51&title_color=D4AF37&text_color=BFD7FF&icon_color=7FB3FF&border_color=D4AF37" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0B1D51&height=120&section=footer" width="100%">

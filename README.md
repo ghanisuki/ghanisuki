@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="https://raw.githubusercontent.com/ghanisuki/ghanisuki/main/animasi.gif.gif" width="400">
+   <img src="https://raw.githubusercontent.com/ghanisuki/ghanisuki/main/animasi.gif.gif" width="400">
 </p>
 
 <h1 align="center">Hai, saya Ghani 👋</h1>
